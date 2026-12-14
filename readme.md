@@ -17,6 +17,9 @@ python score.py --predictions validation_predictions.csv --december-predictions 
 
 The scorer validates both files and creates `scorer_results/candidate_december.png`.
 
+this is my shareable url link to my loom video :
+https://www.loom.com/share/a3c58c17ad60408daa72d0ad282952a0
+
 ## Submit
 
 - GitHub repository containing your code, dependencies, and run instructions
